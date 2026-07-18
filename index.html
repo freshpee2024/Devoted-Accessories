@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Devoted Accessories</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </head>
+    <body>
+            <header>
+
+                <img src="Photos/logo.png" alt="Devoted Accessories" class="logo">
+
+                <nav>
+
+                    <a href="#intro">Intro</a>
+                    <a href="#about">About</a>
+                    <a href="#shop">Shop</a>
+
+                </nav>
+
+                <div class="cart-wrapper">
+
+                    <img src="Photos/cart.png" alt="cart" id="cartIcon" class="cart-icon">
+
+                    <span id="cartCount">0</span>
+
+                </div>
+
+            </header>
+
+            <section id="intro">
+
+                <div class="hero-text">
+
+                    <h3>WELCOME TO</h3>
+
+                    <h1>DEVOTED</h1>
+
+                    <h1>ACCESSORIES</h1>
+
+                    <p>The Finishing Touch. Devoted To You.</p>
+
+                    <a href="#shop" class="hero-btn">
+                        Shop Now
+                    </a>
+
+                </div>
+
+                <div class="hero-image">
+
+                    <img src="Photos/back image.png" alt="">
+
+                </div>
+
+            </section>
+
+            <section id="about">
+
+                <h2>About Us</h2>
+
+                <p>
+
+                    Welcome to Devoted Accessories, your trusted destination for premium mobile phones, accessories, smartwatches, Bluetooth speakers, PC accessories and much more.
+
+                </p>
+
+            </section>
+
+            <section id="shop">
+                <h1 class="shop-title">
+                    OUR GADGETS
+                </h1>
+
+                <div class="products">
+                    <div class="product" data-id="1">
+
+                        <div class="image-container">
+
+                            <img src="Photos/product1.png" alt="" class="product-image">
+
+                            <div class="overlay">
+
+                                <span class="overlay-price">
+
+                                    GH₵899
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <h3 class="product-name">
+                            Samsung TV
+                        </h3>
+
+                        <p class="product-price">GH₵899</p>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                    <div class="product" data-id="2">
+
+                        <div class="image-container">
+
+                            <img src="Photos/product2.png" alt="" class="product-image">
+
+                            <div class="overlay">
+
+                                <span class="overlay-price">
+
+                                    GH₵899
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <h3 class="product-name">
+                            Pixel 4a
+                        </h3>
+
+                        <p class="product-price">GH₵899</p>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                    <div class="product" data-id="3">
+
+                        <div class="image-container">
+
+                            <img src="Photos/product3.png" alt="" class="product-image">
+
+                            <div class="overlay">
+
+                                <span class="overlay-price">
+
+                                    GH₵899
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <h3 class="product-name">
+                            Ps 5
+                        </h3>
+
+                        <p class="product-price">GH₵899</p>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                    <div class="product" data-id="4">
+
+                        <div class="image-container">
+
+                            <img src="Photos/product4.png" alt="" class="product-image">
+
+                            <div class="overlay">
+
+                                <span class="overlay-price">
+
+                                    GH₵899
+
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <h3 class="product-name">
+                            MacBook Air
+                        </h3>
+
+                        <p class="product-price">GH₵899</p>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                    <div class="product" data-id="5">
+                        <div class="image-container">
+
+                            <img src="Photos/product5.png" alt="" class="product-image">
+
+                            <div class="overlay">
+
+                                <span class="overlay-price">
+
+                                    GH₵899
+
+                                </span>
+
+                            </div>
+
+                        </div>
+                        
+
+                        <h3 class="product-name">
+                            Apple Watch
+                        </h3>
+
+                        <p class="product-price">GH₵899</p>
+
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                    <div class="product" data-id="6">
+                        <div class="image-container">
+
+                            <img src="Photos/product6.png" alt="" class="product-image">
+                            <div class="overlay">
+
+                                <span class="overlay-price">
+
+                                    GH₵899
+
+                                </span>
+
+                            </div>
+
+                        </div>
+                        
+
+                        <h3 class="product-name">
+                            AirPods
+                        </h3>
+
+                        <p class="product-price">GH₵899</p>
+                        
+                        <button class="cart-btn">
+                            Add to Cart
+                        </button>
+
+                    </div>
+                </div>
+            </section>
+
+            <div id="cartModal">
+
+                    <div class="cart-box">
+
+                        <span class="close">&times;</span>
+
+                        <h2>Your Cart</h2>
+
+                        <div id="cartItems">
+
+                            <p class="empty-cart">
+
+                                Your cart is empty.
+
+                            </p>
+
+                        </div>
+
+                        <hr>
+
+                        <div class="customer">
+
+                            <h3>Customer Details</h3>
+
+                            <div class="customer-grid">
+
+                                <div class="input-group">
+                                    <label>Full Name</label>
+                                    <input type="text" id="customerName">
+                                </div>
+
+                                <div class="input-group">
+                                    <label>Email Address</label>
+                                    <input type="email" id="customerEmail">
+                                </div>
+
+                                <div class="input-group">
+                                    <label>Phone Number</label>
+                                    <input type="tel" id="customerPhone">
+                                </div>
+
+                                <div class="input-group full-width">
+                                    <label>Delivery Address</label>
+                                    <textarea id="customerAddress"></textarea>
+                                </div>
+
+                            </div>
+
+                        </div>
+                        <hr>
+
+                        <div class="summary">
+
+                            <div>
+
+                            <span>
+
+                                Subtotal
+
+                            </span>
+
+                            <span id="subtotal">
+
+                                GH₵0
+
+                            </span>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+
+                                Delivery
+
+                            </span>
+
+                            <span id="delivery">
+
+                                GH₵50
+
+                            </span>
+
+                        </div>
+
+                        <div class="grand-total">
+
+                            <strong>
+
+                             Total
+
+                            </strong>
+
+                            <strong id="total">
+
+                                GH₵50
+
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <div class="cart-buttons">
+
+                        <button id="clearCart">
+
+                            Clear Cart
+
+                        </button>
+
+                        <button id="checkout">
+
+                            Checkout
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <script src="https://js.paystack.co/v1/inline.js"></script>
+
+            <script src="script.js"></script>
+
+            <div id="successModal" class="success-modal">
+
+                <div class="success-box">
+
+                    <div class="checkmark">
+                        ✓
+                    </div>
+
+                    <h2>Payment Successful!</h2>
+
+                    <p>
+                        Thank you for shopping with
+                        <strong>Devoted Accessories</strong>.
+                    </p>
+
+                    <p id="receiptNumber"></p>
+
+                    <button id="continueShopping">
+                        Continue Shopping
+                    </button>
+
+                </div>
+
+            </div>
+
+            <footer>
+
+                <div class="footer-container">
+
+                    <!-- Logo/About -->
+                    <div class="footer-box">
+
+                        <img src="Photos/logo.png" alt="" class="footer-logo">
+
+                        <h2>Devoted Accessories</h2>
+
+                        <p>
+                            Your one-stop shop for quality mobile phones,
+                            mobile accessories, smart watches,
+                            PC accessories, BT speakers and much more.
+                        </p>
+
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-box">
+
+                        <h3>Quick Links</h3>
+
+                        <a href="#intro">Home</a>
+
+                        <a href="#about">About</a>
+
+                        <a href="#shop">Shop</a>
+
+                        <a href="#contact">Contact</a>
+
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="footer-box" id="contact">
+
+                        <h3>Contact Us</h3>
+
+                        <p>📍 Accra, Ghana</p>
+
+                        <p>📞 +233 XX XXX XXXX</p>
+
+                        <p>✉ devotedaccessories@gmail.com</p>
+
+                    </div>
+
+                    <!-- Social -->
+                    <div class="footer-box">
+
+                        <h3>Follow Us</h3>
+
+                        <div class="social-icons">
+
+                            <a href="YOUR_FACEBOOK_LINK">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+
+                            <a href="YOUR_INSTAGRAM_LINK">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+
+                            <a href="YOUR_TIKTOK_LINK">
+                                <i class="fab fa-tiktok"></i>
+                            </a>
+
+                            <a href="https://wa.me/233XXXXXXXXX">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="copyright">
+
+                    © <span id="year"></span> Devoted Accessories.
+                    All Rights Reserved.
+
+                </div>
+
+            </footer>
+
+        <button id="backToTop" title="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </body>
+</html>
