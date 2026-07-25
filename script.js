@@ -100,49 +100,6 @@ buttons.forEach(button => {
 
 });
 
-function addToCart(id, name, price, image) {
-
-    cart.push({
-
-        id,
-        name,
-        price,
-        image,
-        quantity: 1
-
-    });
-
-    const btn = document.querySelector(
-
-        `.product[data-id="${id}"] .cart-btn`
-
-    );
-
-    btn.innerText = "Remove from Cart";
-
-    btn.classList.add("remove");
-
-    renderCart();
-
-}
-
-function removeFromCart(id) {
-
-    cart = cart.filter(item => item.id !== id);
-
-    const btn = document.querySelector(
-
-        `.product[data-id="${id}"] .cart-btn`
-
-    );
-
-    btn.innerText = "Add to Cart";
-
-    btn.classList.remove("remove");
-
-    renderCart();
-
-}
 
 function renderCart() {
 
@@ -601,6 +558,8 @@ function payWithPaystack() {
 
         callback: function(response){
 
+            console.log(response);
+
             document.body.style.cursor = "default";
 
             paymentSuccessful(response.reference);
@@ -621,42 +580,39 @@ function payWithPaystack() {
 
 }
 
-function paymentSuccessful(reference){
+function paymentSuccessful(reference) {
 
     const today = new Date();
 
-        receiptNumber.innerHTML = `
-
+    receiptNumber.innerHTML = `
         Order Reference
-
         <br><br>
-
         <strong>${reference}</strong>
-
         <br><br>
-
         ${today.toLocaleString()}
+    `;
 
-        `;
-
-    successModal.style.display = "flex";
-
+    // Clear the cart completely
     cart = [];
 
-    saveCart();
+    // Remove it from localStorage
+    localStorage.removeItem("devotedCart");
 
-    renderCart();
-
-    cartModal.style.display = "none";
-
-    document.querySelectorAll(".cart-btn").forEach(btn=>{
-
-        btn.innerText="Add to Cart";
-
+    // Reset all Add to Cart buttons
+    document.querySelectorAll(".cart-btn").forEach(btn => {
+        btn.innerText = "Add to Cart";
         btn.classList.remove("remove");
-
     });
 
+    // Update the UI
+    renderCart();
+    updateTotals();
+
+    // Close cart modal
+    cartModal.style.display = "none";
+
+    // Show success modal
+    successModal.style.display = "flex";
 }
 
 continueShopping.addEventListener("click",()=>{
